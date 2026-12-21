@@ -1,0 +1,6 @@
+{
+  "name": "prod.dil0 — Independent Music Production & Licensing",
+  "description": "Futuristic underground beat catalog, exclusive instrumental licensing, mixing & mastering, and custom beat production by prod.dil0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

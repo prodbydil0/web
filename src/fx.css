@@ -1,0 +1,12 @@
+.fx-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:90;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--accent),var(--accent-2));pointer-events:none}
+.pro-card::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--accent) 14%,transparent),transparent 70%)}
+.pro-card:hover::after{opacity:1}
+.fx-ripple{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:currentColor;opacity:.35;pointer-events:none;animation:fxRipple .6s ease-out forwards}
+@keyframes fxRipple{to{transform:scale(18);opacity:0}}
+.fx-wave{display:flex;align-items:center;justify-content:space-between;height:72px;overflow:hidden;gap:3px}
+.fx-wave i{flex:1;max-width:6px;border-radius:9px;background:linear-gradient(var(--accent),var(--accent-2));animation:eqBar 1.6s ease-in-out infinite}
+.fx-steps{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.fx-steps li{border-top:1px solid var(--border);padding-top:16px}
+@media (prefers-reduced-motion:reduce){.fx-wave i,.fx-ripple{animation:none}.fx-ripple,.fx-progress{display:none}}
+:root[data-motion='minimal'] .fx-wave i{animation:none}
+:root[data-motion='minimal'] :is(.fx-ripple,.fx-progress){display:none}
